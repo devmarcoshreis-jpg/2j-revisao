@@ -29,7 +29,7 @@ header{
     height: 120px;
     border-radius: 50%;
 }
-.container {
+#container {
     display: flex;
     align-items: center;
     gap: 30px;
@@ -152,4 +152,58 @@ strong{
 #matchMusical h1{
     font-size: 50px;
     padding-block: 20px;
+}
+
+#sobre {
+    text-align: center;
+    font-size: 32px;
+    color: #ffffff;
+}
+
+.container {
+    display: flex;
+    background-color: #c7b28a;
+    width: 95%;
+    margin: auto;
+    padding: 40px;
+    border: 3px solid #3b2314;
+}
+
+.coluna-esquerda,
+.coluna-direita {
+    width: 50%;
+    padding: 10px;
+}
+
+.coluna-esquerda {
+    border-right: 2px solid #3b2314;
+    font-size: 25px;
+    border-color: #ffffff;
+}
+
+.imagem-box {
+    background-color: black;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+.descricao {
+    margin-bottom: 20px;
+    padding: 5px;
+    font-size: 25px;
+}
+
+.botao {
+    background-color: #b68a47;
+    border: none;
+    padding: 15px 40px;
+    border-radius: 20px;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.botao:hover {
+    background-color: #b68a47;
 }
