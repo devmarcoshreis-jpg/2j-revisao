@@ -30,20 +30,62 @@
           <a href="#"><img src="assets/images/xtwiter.png" alt="Twitter"></a>
         </div>
       </div>
+        <script>
+          const imgs = document.getElementById("img");
+          const img = document.querySelectorAll("#img img");
+
+          let idx = 0;
+
+          function carrossel(){
+            idx++;
+
+            if(idx > img.length - 1){
+              idx = 0;
+            }
+
+            const largura = document.querySelector(".carrossel").clientWidth;
+
+            imgs.style.transform = `translateX(${-idx * largura}px)`;
+          }
+
+          setInterval(carrossel, 2000);
+      </script>
     </header>
-    <main>
-      
-      <!-- início:victor oliveira -->
+    <main>  
+    <!-- início:victor oliveira -->
       <section id="inicio">
-
+          <div class="carrossel">
+            <div class="container1" id="img">
+              <img src="assets/images/img1.avif" alt="img1">
+              <img src="assets/images/img2.webp" alt="img2">
+              <img src="assets/images/im3.jpeg" alt="img3">
+              <img src="assets/images/img4.jpg" alt="img4">
+            </div>
+          </div>
       </section>
-     
+      
 
-      <!-- amèrica Symphony:victor oliveira -->
+        <!-- amèrica Symphony:victor oliveira -->
 
       <section id="americaSymphony">
-        
+        <h1>América Symphony</h1>
+        <div class="ams">
+          <div class="imagem-container">
+            <img src="assets/images/aurorasinf.png" alt="Imagem América Symphony" />
+          </div>
+          <div class="txt">
+            <h2>O Maior Encontro Sinfônico da América Latina</h2>
+            <p>
+              Lorem ipsum dolor sit amet consectetur, adipisicing elit. Odit porro vel est dolor quis sint perspiciatis libero dignissimos in eos harum sit, recusandae nulla blanditiis, tempore iusto error excepturi sequi!
+            </p>
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam quia officiis fugit recusandae tempora modi voluptatibus molestias, sit doloribus, nemo explicabo dolor distinctio. Alias commodi, cumque laborum explicabo tempora tempore?
+            </p>
+          </div>
+        </div>
       </section>
+
+
 
       <!-- Eventos: Marcos Reis -->
 
