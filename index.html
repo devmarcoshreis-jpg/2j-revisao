@@ -34,25 +34,28 @@
         </div>
       </div>
         <script>
-          const imgs = document.getElementById("img");
-          const img = document.querySelectorAll("#img img");
+     window.onload = function() {
 
-          let idx = 0;
+  const imgs = document.getElementById("img");
+  const img = document.querySelectorAll("#img img");
 
-          function carrossel(){
-            idx++;
+  let idx = 0;
 
-            if(idx > img.length - 1){
-              idx = 0;
-            }
+  function carrossel(){
+    idx++;
 
-            const largura = document.querySelector(".carrossel").clientWidth;
+    if(idx >= img.length){
+      idx = 0;
+    }
 
-            imgs.style.transform = `translateX(${-idx * largura}px)`;
-          }
+    const largura = document.querySelector(".carrossel").clientWidth;
+    imgs.style.transform = `translateX(${-idx * largura}px)`;
+  }
 
-          setInterval(carrossel, 2000);
-      </script>
+  setInterval(carrossel, 2000);
+
+}
+    </script>
     </header>
     <main>  
     <!-- início:victor oliveira -->
