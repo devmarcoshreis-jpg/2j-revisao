@@ -1,8 +1,9 @@
-
+/*Marcos Reis*/
 section{
     background-color: #35200B;
     height: 100vh;
     border: solid 2px, black;
+    color: #ffffff;
 }
 
 * {
@@ -124,9 +125,6 @@ nav a:hover {
   border-radius: 8px;
   text-decoration: none;
 }
-.btn :hover{
-    text-shadow:4px 4px 4px #ffffff;
-}
 
 .btn-grande {
   background-color: #b68a47;
@@ -153,6 +151,8 @@ strong{
     font-size: 50px;
     padding-block: 20px;
 }
+
+/*Igor aragão*/
 
 #sobre {
     text-align: center;
@@ -206,4 +206,72 @@ strong{
 
 .botao:hover {
     background-color: #b68a47;
+}
+
+/*Victor oliveira*/
+
+#inicio{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.carrossel {
+  width: 1000px;    
+  height: 550px;      
+  overflow: hidden;   
+  border-radius: 15px;
+  box-shadow: 2px 2px 6px black;
+  margin: auto;
+}
+
+.container1 {
+  display: flex;                 
+  transition: transform 1s ease-in-out;
+}
+
+.container1 img {
+  width: 1000px; 
+  object-fit: cover;
+  flex-shrink: 0; 
+}
+
+#americaSymphony {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.ams {
+  display: flex;
+  align-items: center; 
+  justify-content: space-between; 
+  max-width: 1300px; 
+  height: 500px;
+  background-color: #C9B89C;
+  border-radius: 15px;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.imagem-container {
+  flex: 1; 
+  max-width: 300px; 
+}
+
+.imagem-container img {
+  width: 100%; 
+  height: 100%;
+  object-fit: cover; 
+  border-radius: 15px;
+}
+
+.txt {
+  flex: 1; 
+  margin-left: 30px; 
+  color: #35200B;
+  font-size: 18px;
+  line-height: 1.5;
 }
