@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Symphony In America</title>
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="js/index.js">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap" rel="stylesheet">
@@ -13,18 +14,20 @@
     <header>
       <div id="container">
         <div class="logo">
-          <img src="assets/images/logo.png" alt="América Symphony">
+          <a href="./index.html">
+            <img src="assets/images/logo.png" alt="América Symphony">
+          </a>
         </div>
 
-        <nav>
+        <nav> 
           <ul>
-            <li><a href="#inicio">Início</a></li>
-            <li><a href="#americaSymphony">América Symphony</a></li>
-            <li><a href="#eventos">Eventos</a></li>
-            <li><a href="#matchMusical">Match Musical</a></li>
-            <li><a href="#planos">Planos</a></li>
-            <li><a href="#sobre">Sobre</a></li>
-            <li><a href="#loja">Loja</a></li>
+            <li><a class="link" href="#inicio">Início</a></li>
+            <li><a class="link" href="#americaSymphony">América Symphony</a></li>
+            <li><a class="link" href="#eventos">Eventos</a></li>
+            <li><a class="link" href="#matchMusical">Match Musical</a></li>
+            <li><a class="link" href="#planos">Planos</a></li>
+            <li><a class="link" href="#sobre">Sobre</a></li>
+            <li><a class="link" href="#loja">Loja</a></li>
           </ul>
         </nav>
         <div class="redes">
@@ -33,32 +36,9 @@
           <a href="#"><img src="assets/images/xtwiter.png" alt="Twitter"></a>
         </div>
       </div>
-        <script>
-     window.onload = function() {
-
-  const imgs = document.getElementById("img");
-  const img = document.querySelectorAll("#img img");
-
-  let idx = 0;
-
-  function carrossel(){
-    idx++;
-
-    if(idx >= img.length){
-      idx = 0;
-    }
-
-    const largura = document.querySelector(".carrossel").clientWidth;
-    imgs.style.transform = `translateX(${-idx * largura}px)`;
-  }
-
-  setInterval(carrossel, 2000);
-
-}
-    </script>
     </header>
     <main>  
-    <!-- início:victor oliveira -->
+      <!-------------------------------------------------------------------------------------- Início: Victor Oliveira /*------------------------------------------------------------------------------------->
       <section id="inicio">
           <div class="carrossel">
             <div class="container1" id="img">
@@ -71,7 +51,7 @@
       </section>
       
 
-        <!-- amèrica Symphony:victor oliveira -->
+        <!-------------------------------------------------------------------------------------- américa Symphony:victor oliveira /*------------------------------------------------------------------------------------->
 
       <section id="americaSymphony">
         <h1>América Symphony</h1>
@@ -93,7 +73,7 @@
 
 
 
-      <!-- Eventos: Marcos Reis -->
+      <!-------------------------------------------------------------------------------------- Eventos: Marcos Reis /*------------------------------------------------------------------------------------->
 
       <section id="eventos" class="cards">
         <h1>Eventos</h1>
@@ -109,7 +89,7 @@
               <li>Data: 12 de abril de 2026</li>
               <li>Capacidade do local: 1.800 pessoas</li>
             </ul>
-            <button id="smallBtn" class="btn1">Saiba mais</button>
+            <button class="learnMore" id="auroraBtn">Saiba mais</button>
           </article>
           <article class="card">
             <h2>Noite Barroca Iluminada</h2>
@@ -121,7 +101,7 @@
               <li>Data: 7 de junho de 2026</li>
               <li>Capacidade do local: 600 pessoas</li>
             </ul>
-            <button id="smallBtn" class="btn1">Saiba mais</button>
+            <button class="learnMore" id="barrocaBtn">Saiba mais</button>
           </article>
           <article class="card">
             <h2>Câmara Contemporânea 21</h2>
@@ -133,7 +113,7 @@
               <li>Data: 18 a 20 de setembro de 2026</li>
               <li>Capacidade do local: 450 pessoas</li>
             </ul>
-            <button id="smallBtn" class="btn1">Saiba mais</button>
+            <button class="learnMore" id="camaraBtn">Saiba mais</button>
           </article>
           <article class="card">
             <h2>Grande Gala Lírica Imperial</h2>
@@ -145,7 +125,7 @@
               <li>Data: 22 de novembro de 2026</li>
               <li>Capacidade do local: 2.300 pessoas</li>
             </ul>
-            <button id="smallBtn" class="btn1">Saiba mais</button>
+            <button class="learnMore" id="galaBtn">Saiba mais</button>
           </article>
         </div>
         <div class="mais-eventos">
@@ -156,15 +136,17 @@
         
       </section>
 
-      <!-- Match musical: Marcos Reis -->
+      <!-------------------------------------------------------------------------------------- Match Musical: Marcos Reis /*------------------------------------------------------------------------------------->
       
       <section id="matchMusical" class="cards">
+        <div class="card" id="match">
           <h1 >Match Músical</h1>
           <h2>Amplie seu gosto com uma curadoria sob medida.</h2>
           <button id="comecarBtn" class="btn1">Começar</button>
-      </section>
+        </div>
+        </section>
 
-      <!-- planos: Marcos Reis -->
+      <!-------------------------------------------------------------------------------------- planos: Marcos Reis /*------------------------------------------------------------------------------------->
 
       <section id="planos" class="cards">
         <h1>Escolha Seu Plano</h1>
@@ -223,7 +205,7 @@
         </div>
       </section>
 
-      <!-- Sobre: Igor Aragão-->
+      <!-------------------------------------------------------------------------------------- Sobre: Igor Aragão /*------------------------------------------------------------------------------------->
 
       <section id="sobre">
         <h1 >Sobre</h1>
@@ -261,7 +243,7 @@
       
       </section>
 
-        <!-- Loja: Igor Aragão-->
+        <!-------------------------------------------------------------------------------------- Loja: Igor Aragão /*------------------------------------------------------------------------------------->
 
       <section id="loja">
         <div class="container2">
@@ -301,5 +283,7 @@
     <footer>
       
     </footer>
+    <script src="js/carrossel.js"></script>
+    <script src="js/button.js"></script>
   </body>
 </html>
