@@ -467,6 +467,7 @@ h1 {
     box-sizing: border-box;
 }
 
+
 body {
     font-family: Arial, sans-serif;
     background-color: #4b240b;
@@ -495,18 +496,16 @@ header h1 {
     background-color: #b68a47;
     padding: 12px 10px;
     border-radius: 8px;
-    display: inline-block; /* ISSO faz ele não ocupar 100% */
+    display: inline-block; /* não ocupa 100% */
 }
 
 .menu a {
     text-decoration: none;
     font-size: 18px;
-    border: 0px solid transparent;
     border-radius: 8px;
     padding: 2px 4px;
     color: white;
-    margin: 10px 05px;
-   
+    margin: 0 5px;
 }
 
 .menu a:hover {
@@ -514,57 +513,62 @@ header h1 {
     transition: 0.3s;
     border-radius: 8px;
     padding: 4px 12px;
-    font-size: 20px
+    font-size: 20px;
 }
+
+
 
 /* TÍTULO */
 .conteudo {
     text-align: center;
-    
 }
 
 .conteudo h2 {
     font-size: 28px;
-    margin-bottom: 40px;
+    margin-bottom: 20px; /* reduzido */
     font-weight: 500;
 }
 
 /* CARDS */
 .produtos {
     display: flex;
+    align-items: center;
     justify-content: center;
-    gap: 40px;
+    gap: 30px; /* menor espaço entre cards */
     flex-wrap: wrap;
+    margin-bottom: 0;
+    padding-bottom: 0;
 }
 
 .cardloja {
+    
     font-size: 20px;
     background-color: #d8c3a5;
     width: 290px;
-    height: 440px;
     padding: 15px;
     border-radius: 8px;
     text-align: center;
     border: 5px transparent solid;
+    display: flex;
+    flex-direction: column;
+    /* altura automática */
 }
 
 .botcomprar {
     background-color: #b68a47;
     border: none;
-    padding: 10px 30px;
+    padding: 12px 25px; /* mais compacto */
     border-radius: 20px;
     color: white;
-    font-size: 23px;
+    font-size: 20px;
     cursor: pointer;
-    padding: 15px 30px;
 }
 
 .botcomprar:hover {
-    background-color: #00000067;
+    background-color: #4b240b;
     transition: 0.3s;
     border-radius: 20px;
-    padding: 15px 30px;
-    font-size: 25px
+    font-size: 22px;
 }
 
 .imagem {
@@ -572,17 +576,17 @@ header h1 {
     height: 290px;
     background-color: #8d7b75;
     border-radius: 6px;
-    margin-bottom: 10px;
+    margin-bottom: 5px; /* reduzido */
 }
 
 .card p {
-    margin: 8px 0;
+    margin: 6px 0;
     font-size: 15px;
 }
 
 .card span {
     display: block;
-    margin-bottom: 12px;
+    margin-bottom: 8px; /* reduzido */
     font-weight: 500;
 }
 
@@ -593,5 +597,5 @@ header h1 {
     border: none;
     border-radius: 6px;
     cursor: pointer;
-    padding: 10px 30px 25px 30px;
+    padding: 10px 20px; /* removido excesso */
 }
