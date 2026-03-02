@@ -321,8 +321,19 @@ strong{
   height: 550px;      
   overflow: hidden;   
   border-radius: 15px;
-  box-shadow: 2px 2px 6px black;
+  box-shadow: 2px 2px 20px rgb(131, 99, 4);
   margin: auto;
+}
+.carrossel{
+  transition: all 0.4s ease;
+  border-radius: 15px; /* mantém seu padrão */
+}
+
+carrossel:hover {
+  box-shadow: 
+    0 15px 30px rgba(212, 175, 55, 0.25),
+    0 5px 15px rgba(53, 32, 11, 0.15);
+  transform: scale(1.02);
 }
 
 .container1 {
@@ -353,11 +364,27 @@ strong{
   border-radius: 15px;
   padding: 20px;
   box-sizing: border-box;
+  box-shadow: 2px 2px 20px rgb(131, 99, 4); 
+  margin: auto;
 }
 
 .imagem-container {
   flex: 1; 
   max-width: 300px; 
+}
+
+
+.imagem-container img {
+  position: relative;
+  z-index: 1;
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+
+
+.imagem-container:hover img {
+  transform: scale(1.04);
+  box-shadow: 0 20px 40px rgba(135, 68, 0, 0.3);
+  
 }
 
 .imagem-container img {
@@ -374,6 +401,20 @@ strong{
   font-size: 18px;
   line-height: 1.5;
 }
+
+.ams {
+  transition: all 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.ams:hover {
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 25px 50px rgba(53, 32, 11, 0.18);
+  box-shadow: 
+    0 15px 30px rgba(212, 175, 55, 0.25),
+    0 5px 15px rgba(53, 32, 11, 0.15);
+  transform: scale(1.02);
+}
+/*Victor Oliveira*/
 
 /*Igor Aragão - Loja*/
 
