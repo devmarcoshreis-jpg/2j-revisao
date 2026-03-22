@@ -1,93 +1,57 @@
-# avaliacaoDiagnostica
+# Site de promoção de Eventos de Música Clássica:
+
+### América Symphony.
+
+A América Symphony é mais do que um simples site, é um evento colossal por toda a américa do sul, que divulga tanto a música clássica erudita quanto as releituras de músicas atuais no estilo clássico. Com o propósito de promover a música clássica para aqueles que ainda não a conhecem e para os amantes do gênero.  
+
+## Sobre o projeto
+
+Como primeiro projeto do segundo semestre de Programação Web, foi nos instruido criar um site para promoção de eventos de música clássica.Com o objetivo de aprender mostrar os nível dos nossos conhecimentos, funcionando como um nivelamento para o segundo semestre. Foram formados trios escolhidos aleatoriamente, e cada trio ficou responsável por criar um site com seu devido tema. O meu trio ficou responsável por criar um site de promoção de eventos de música clássica.
+
+# Notas importantes sobre o projeto:
+- O site fora feito com um prazo curto de tempo, o que fez com que nossa coordenação fosse um pouco difícil, e o resultado final não tenha sido tão bom quanto poderia ser, mas mesmo assim, conseguimos criar um site não tão bom, mas que cumpre o que foi pedido, que era diagnosticar o nível dos nossos conhecimentos até então.
+- A divisão de tarefas não foi tão eficiente, o que fez com que o trabalho fosse um pouco mais difícil. E também, o empenho de cada participante foi desigual, o que fez com que o resultado final não tenha sido tão bom quanto poderia ser.
+- O projeto teve grandes mudanças de prazo para entrega, o que fez com que a coordenação do grupo em relação ao tempo ficasse incerta.
+- Este projeto foi nossa primeira tarefa com mais de um desenvolvedor operando no mesmo projeto simultaneamente, o que fez com que a coordenação ficasse instável.
 
 
+## Funcionalidades
+O site apresenta as seguintes funcionalidades:
+- Carrossel de imagens feito com JavaScript para exibir imagens na página inicial, buscando retenção do usuário.
+- Exibição de eventos de música clássica.
+- Cada evento possui uma descrição, sua data e local,.
+- Uso de tags como `<nav>` para navegação entre as `<section>`.
+- Utilização de `<header>` , `<main>` e `<footer>` para organizar o conteúdo.
+- Páginas linkadas para cada categoria (eventos, músicas e artistas) usando `<a>` dentro das `<img>`.
 
-## Getting started
 
-To make it easy for you to get started with GitLab, here's a list of recommended next steps.
+## Tecnologias utilizadas
 
-Already a pro? Just edit this README.md and make it your own. Want to make it easy? [Use the template at the bottom](#editing-this-readme)!
+- HTML.
+- CSS externo.
+- JavaScript externo.
+- Git para controle de versão.
+- GitLab para hospedagem do repositório.
+- Visual Studio Code como editor de código.
+- ChatGPT para Geração de imagens e auxílio na resolução de problemas durante o desenvolvimento do projeto.
 
-## Add your files
+## Passo a passo para executar o projeto.
+1. Clone o repositório para sua máquina local usando o comando:
+   ```
+   git clone 2j-gb-pw2-2026-revisao
+   ```
+2. Navegue até o diretório do projeto:
+   ```
+   cd 2j-gb-pw2-2026-revisao
+   ```
+3. Abra o arquivo `index.html` em seu navegador para visualizar o site.
 
-* [Create](https://docs.gitlab.com/user/project/repository/web_editor/#create-a-file) or [upload](https://docs.gitlab.com/user/project/repository/web_editor/#upload-a-file) files
-* [Add files using the command line](https://docs.gitlab.com/topics/git/add_files/#add-files-to-a-git-repository) or push an existing Git repository with the following command:
+## Experiências e aprendizados 
 
-```
-cd existing_repo
-git remote add origin https://gitlab.com/dev.marcos.h.reis/avaliacaodiagnostica.git
-git branch -M main
-git push -uf origin main
-```
 
-## Integrate with your tools
+  ### Minha experiência individual:
+  Este projeto me ajudou a entender a real importância de uma boa coordenação e divisão de tarefas, para que o resultado final seja o melhor possível, e que não haja desigualdade de trabalho entre os participantes. Também me ajudou a entender a importância de um bom planejamento, pois sem ele, fica impossível organizar o tempo e as tarefas de forma eficiente, causando atrasos e dificuldades na entrega do projeto.
 
-* [Set up project integrations](https://gitlab.com/dev.marcos.h.reis/avaliacaodiagnostica/-/settings/integrations)
+## Versão 2.0:
 
-## Collaborate with your team
-
-* [Invite team members and collaborators](https://docs.gitlab.com/user/project/members/)
-* [Create a new merge request](https://docs.gitlab.com/user/project/merge_requests/creating_merge_requests/)
-* [Automatically close issues from merge requests](https://docs.gitlab.com/user/project/issues/managing_issues/#closing-issues-automatically)
-* [Enable merge request approvals](https://docs.gitlab.com/user/project/merge_requests/approvals/)
-* [Set auto-merge](https://docs.gitlab.com/user/project/merge_requests/auto_merge/)
-
-## Test and Deploy
-
-Use the built-in continuous integration in GitLab.
-
-* [Get started with GitLab CI/CD](https://docs.gitlab.com/ci/quick_start/)
-* [Analyze your code for known vulnerabilities with Static Application Security Testing (SAST)](https://docs.gitlab.com/user/application_security/sast/)
-* [Deploy to Kubernetes, Amazon EC2, or Amazon ECS using Auto Deploy](https://docs.gitlab.com/topics/autodevops/requirements/)
-* [Use pull-based deployments for improved Kubernetes management](https://docs.gitlab.com/user/clusters/agent/)
-* [Set up protected environments](https://docs.gitlab.com/ci/environments/protected_environments/)
-
-***
-
-# Editing this README
-
-When you're ready to make this README your own, just edit this file and use the handy template below (or feel free to structure it however you want - this is just a starting point!). Thanks to [makeareadme.com](https://www.makeareadme.com/) for this template.
-
-## Suggestions for a good README
-
-Every project is different, so consider which of these sections apply to yours. The sections used in the template are suggestions for most open source projects. Also keep in mind that while a README can be too long and detailed, too long is better than too short. If you think your README is too long, consider utilizing another form of documentation rather than cutting out information.
-
-## Name
-Choose a self-explaining name for your project.
-
-## Description
-Let people know what your project can do specifically. Provide context and add a link to any reference visitors might be unfamiliar with. A list of Features or a Background subsection can also be added here. If there are alternatives to your project, this is a good place to list differentiating factors.
-
-## Badges
-On some READMEs, you may see small images that convey metadata, such as whether or not all the tests are passing for the project. You can use Shields to add some to your README. Many services also have instructions for adding a badge.
-
-## Visuals
-Depending on what you are making, it can be a good idea to include screenshots or even a video (you'll frequently see GIFs rather than actual videos). Tools like ttygif can help, but check out Asciinema for a more sophisticated method.
-
-## Installation
-Within a particular ecosystem, there may be a common way of installing things, such as using Yarn, NuGet, or Homebrew. However, consider the possibility that whoever is reading your README is a novice and would like more guidance. Listing specific steps helps remove ambiguity and gets people to using your project as quickly as possible. If it only runs in a specific context like a particular programming language version or operating system or has dependencies that have to be installed manually, also add a Requirements subsection.
-
-## Usage
-Use examples liberally, and show the expected output if you can. It's helpful to have inline the smallest example of usage that you can demonstrate, while providing links to more sophisticated examples if they are too long to reasonably include in the README.
-
-## Support
-Tell people where they can go to for help. It can be any combination of an issue tracker, a chat room, an email address, etc.
-
-## Roadmap
-If you have ideas for releases in the future, it is a good idea to list them in the README.
-
-## Contributing
-State if you are open to contributions and what your requirements are for accepting them.
-
-For people who want to make changes to your project, it's helpful to have some documentation on how to get started. Perhaps there is a script that they should run or some environment variables that they need to set. Make these steps explicit. These instructions could also be useful to your future self.
-
-You can also document commands to lint the code or run tests. These steps help to ensure high code quality and reduce the likelihood that the changes inadvertently break something. Having instructions for running tests is especially helpful if it requires external setup, such as starting a Selenium server for testing in a browser.
-
-## Authors and acknowledgment
-Show your appreciation to those who have contributed to the project.
-
-## License
-For open source projects, say how it is licensed.
-
-## Project status
-If you have run out of energy or time for your project, put a note at the top of the README saying that development has slowed down or stopped completely. Someone may choose to fork your project or volunteer to step in as a maintainer or owner, allowing your project to keep going. You can also make an explicit request for maintainers.
+Estou planejando uma versão 2.0 do site, onde pretendo trabalhar neste projeto sozinho,fazendo dele um síte completo e com todas as ideias que sairam e das que não sairam da teoria, e também incluir mais recursos que aprendi ao decorrer do curso.
